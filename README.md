@@ -16,4 +16,4 @@ MealMate helps home cooks find new recipes that fit their dietary preferences, h
 
 ## Data
 
-The original project used over 200,000 Food.com recipes, including ingredients and nutritional information. This source selection excludes datasets, deployment settings, and external API calls. The [encoder interface](MealMate/core/embeddings.py) expects a separately supplied local model.
+The original project used over 200,000 Food.com recipes, including ingredients and nutritional information. The original implementation used OpenAI embeddings for personalized recipe recommendations. External API integrations and datasets are excluded from this repository.
