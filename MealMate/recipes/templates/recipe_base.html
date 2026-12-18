@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}Recipe Website{% endblock %}</title>
+    {% load static %}
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="/">Home</a>
+            <a href="{% url 'recipe_list' %}">Recipes</a>
+            <a href="{% url 'profile_details' %}">Profile</a>
+        </nav>
+    </header>
+    <main>
+        {% block content %}
+        <!-- Page-specific content goes here -->
+        {% endblock %}
+    </main>
+    <footer>
+        <p>&copy; 2024 Recipe Website</p>
+    </footer>
+</body>
+</html>

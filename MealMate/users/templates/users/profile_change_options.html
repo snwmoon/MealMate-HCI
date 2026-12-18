@@ -1,0 +1,14 @@
+{% extends 'users/profile_base.html' %}
+
+{% block title %}Preferences{% endblock %}
+
+{% block extra_styles %}
+{% load static %}
+<link rel="stylesheet" href="{% static 'users/css/change_options.css' %}">
+{% endblock %}
+
+{% block content %}
+    <div class="container">
+        {% include 'users/options.html' %}
+    </div>
+{% endblock %}

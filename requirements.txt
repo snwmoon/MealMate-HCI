@@ -1,0 +1,5 @@
+Django
+numpy
+pgvector
+Pillow
+psycopg2-binary

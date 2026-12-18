@@ -1,0 +1,249 @@
+@import url('/static/users/css/base.css');
+
+
+body {
+    font-family: 'Rimouski', sans-serif;
+    margin: 0;
+    padding: 20px;
+    background-color: #f9f9f9;
+}
+
+
+.recipe-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #65CB9D;
+    padding: 10px 20px;
+    margin: 15px 50px;
+    border-bottom: 2px solid #ddd;
+}
+
+.recipe-header h1 {
+    text-transform: capitalize;
+    font-size: 2rem;
+    color: #333;
+    margin: 0;
+}
+
+
+.close-button {
+    position: absolute;
+    top: 45px;
+    right: 80px;
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    color: #333;
+    cursor: pointer;
+}
+
+.time {
+    padding-left: 20px;
+    margin-top: 15px;
+    font-size: 20px;
+}
+
+.time span {
+    font-size: 20px;
+    color: #333;
+}
+
+.time span:first-child {
+    font-size: 20px;
+    color: #555;
+}
+
+.time span:last-child {
+    font-size: 24px;
+    color: #000;
+    font-weight: bold;
+}
+
+
+.recipe-info {
+    margin: 20px 50px;
+    background-color: #ffffff;
+    padding: 15px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+
+.left-column {
+    flex: 2;
+}
+
+.left-column .description,
+.left-column .time-servings {
+    margin-bottom: 20px;
+}
+
+
+.right-column {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 20px;
+}
+
+.recipe-info .description {
+    font-family: 'Schoolbell', sans-serif;
+    margin-top: 35px;
+    margin-bottom: 25px;
+    font-size: 1.2rem;
+    padding-left: 20px;
+    padding-right: 70px;
+    color: #555;
+}
+
+.recipe-info .time, .recipe-info .servings {
+    margin-bottom: 20px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #333;
+}
+
+.recipe-info input[type="text"] {
+    width: 50px;
+    padding: 5px;
+    font-size: 1rem;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    text-align: center;
+}
+
+.recipe-info select {
+    padding: 5px;
+    font-size: 1rem;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+
+.recipe-content {
+    display: flex;
+    justify-content: space-between;
+    margin: 20px 50px;
+    gap: 20px;
+}
+
+/* Rating Button */
+.rating-button-container {
+    width: 100%;
+    text-align: center;
+}
+
+.rating-button {
+    font-family: 'Rimouski', sans-serif;
+    font-weight: 700;
+    display: inline-block;
+    background-color: #FF8C42;
+    color: #09393D;
+    padding: 10px 20px;
+    border: 3px solid #09393D;
+    border-radius: 25px;
+    font-size: 1.2rem;
+    text-decoration: none;
+    transition: transform 0.2s ease, border-color 0.2s ease;
+    cursor: pointer;
+    margin-top: 10px;
+    margin-bottom: 200px;
+}
+
+.rating-button:hover {
+    text-decoration: underline;
+    background-color: #FF6A00;
+    color: #09393D;
+    transform: scale(1.1);
+}
+
+.ingredients {
+    background-color: #ffffff;
+    padding: 30px;
+    padding-top: 8px;
+    border-radius: 10px;
+    width: 25%;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.instructions {
+    background-color: #ffffff;
+    padding: 30px;
+    padding-top: 8px;
+    border-radius: 10px;
+    width: 75%;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.ingredients h2, .instructions h2 {
+    font-size: 1.6rem;
+    color: #333;
+}
+
+.ingredients ul, .instructions ol {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 400;
+    margin-top: 10px;
+    padding-left: 20px;
+    color: #555;
+    font-size: 18px;
+    line-height: 1.4;
+}
+
+.ingredients ul ul, .instructions ol ul {
+    padding-left: 20px;
+}
+
+.instructions ol li {
+    margin-bottom: 10px;
+}
+
+.instructions ol li strong {
+    color: #333;
+}
+
+/* Nutrition Facts */
+.Nutrition {
+    width: 100%;
+    margin-right: 40px;
+}
+
+.Nutrition table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.Nutrition td {
+    padding: 8px 10px;
+    vertical-align: top;
+}
+
+.Nutrition tr:nth-child(odd) {
+    background-color: #f9f9f9;
+}
+
+.Nutrition td:nth-child(2n+1) {
+    text-align: left;
+}
+
+.Nutrition td:nth-child(2n) {
+    text-align: right;
+}
+
+.Nutrition td[colspan="2"] {
+    text-align: center;
+    font-size: 1.2em;
+    padding: 10px 0;
+}
+
+.divider {
+    width: 500px;
+    border-top: 1px solid #ccc;
+    margin: 0px 20px;
+}

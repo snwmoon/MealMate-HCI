@@ -1,0 +1,354 @@
+@import url('/static/users/css/base.css');
+
+
+body {
+    font-family: 'Rimouski', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f9f9f9;
+}
+
+
+.explore-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #ffffff;
+    padding: 5px 15px;
+    border-bottom: 2px solid #f0f0f0;
+    height: 85px;
+    box-sizing: border-box;
+}
+
+.explore-header .logo {
+    display: flex;
+    align-items: center;
+}
+
+.explore-header .logo img {
+    height: 40px;
+    margin-right: 10px;
+}
+
+.instructions {
+    text-align: center;
+    font-size: 1.7rem;
+    /* font-weight: bold;  */
+    margin-top: 60px;
+    color: #333;
+}
+
+
+.search-bar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 18px auto;
+    margin-bottom: 25px;
+    width: fit-content;
+}
+
+.search-bar input {
+    font-family: 'Rimouski', sans-serif;
+    flex: 1;
+    min-width: 550px;
+    padding: 10px;
+    font-size: 1rem;
+    border: 1px solid #ddd;
+    border-right: none;
+    border-radius: 12px 0 0 12px;
+    outline: none;
+    box-sizing: border-box;
+}
+
+.search-bar button {
+    padding: 8px 20px;
+    font-size: 1rem;
+    background-color: #65CB9D;
+    color: #09393D;
+    border: none;
+    border-radius: 0 12px 12px 0;
+    cursor: pointer;
+}
+
+
+.reload-button-container {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.reload-button {
+    display: flex;
+    align-items: center;
+    padding: 10px 20px;
+    border: none;
+    background-color: #ff8c42;
+    border-radius: 25px;
+    cursor: pointer;
+    color: white;
+    font-size: 1rem;
+    margin-bottom: 60px;
+}
+
+
+.reload-button .button-text {
+    font-family: 'Rimouski', sans-serif;
+    font-weight: 600;
+    font-size: 1.2rem;
+}
+
+
+.user-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.user-actions .preferences {
+    padding: 10px 20px;
+    font-size: 18px;
+    font-weight: bold;
+    background-color: #65CB9D;
+    color: #09393D;
+    border: 3px solid #09393D;
+    border-radius: 25px;
+    cursor: pointer;
+    text-decoration: none;
+    transition: transform 0.2s ease, border-color 0.2s ease;
+    text-align: center;
+    width: 130px;
+    margin-right: 5px;
+}
+
+.user-actions .preferences:hover {
+    text-decoration: underline;
+    background-color: #ff8e51;
+    transform: scale(1.02);
+}
+
+.user-actions .profile-button {
+    background: none;
+    border: 3px solid #09393D;
+    padding: 0;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 80px;
+    height: 50px;
+    border-radius: 25px;
+    transition: transform 0.2s ease;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.user-actions 
+
+.user-actions .profile-button:hover {
+    transform: scale(1.1);
+}
+
+
+.menu-items {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 60px;
+    margin-top: 20px;
+    margin-bottom: 150px;
+}
+
+.menu-item {
+    display: flex;
+    flex-direction: column; /* Align content vertically */
+    justify-content: space-between; /* Ensure the content takes up available space */
+    align-items: center;
+    width: 350px;
+    min-height: 50px; /* Set a minimum height to ensure it fits content */
+    background-color: white;
+    border: 2px solid #ddd;
+    border-radius: 45px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s, box-shadow 0.2s;
+    padding: 18px;
+
+    /* width: 350px;
+    background-color: white;
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s, box-shadow 0.2s;*/
+}
+
+/* .menu-item img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+} */
+
+
+.menu-item h3 {
+    text-transform: capitalize;
+    font-size: 1.8rem;
+    text-decoration: underline;
+    color: #333;
+    margin: 10px 0;
+}
+
+a {
+    text-decoration: none; /* Ta bort understrykning */
+    color: inherit; /* Ärva textfärgen från föräldraelementet */
+}
+
+
+.menu-item h4 {
+    font-size: 1.2rem;
+    color: #333;
+    margin: 7px 0;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+.menu-item h5 {
+    display: flex;
+    flex-wrap: wrap; /* Gör att hashtagsen bryts till nästa rad vid behov */
+    gap: 10px; /* Utrymme mellan hashtags */
+    justify-content: center;
+    margin: 10px 20px; /* Utrymme runt hela blocket */
+}
+
+.menu-item h5 span {
+    padding: 5px 10px; /* Lite utrymme runt texten i varje hashtag */
+    background-color: #f0f0f0; /* Bakgrundsfärg för att göra boxarna synliga */
+    border-radius: 5px; /* Ger rundade hörn */
+    text-align: center;
+    white-space: nowrap; /* Hindrar texten från att brytas */
+}
+
+/* Style for individual hashtags */
+.menu-item h5 .hashtagA {
+    margin-left: 40px;
+    background-color: #f0f0f0; /* Light gray background */
+    display: inline-block; /* Ensures the background only wraps around each span */
+    padding: 3px 5px; /* Add some space inside the background */
+    margin: 0; /* Add spacing between hashtags */
+    border-radius: 5px; /* Optional rounded corners */
+    font-size: 0.9rem; /* Adjust font size if needed */
+    margin: 0px;
+}
+
+.menu-item h5 .hashtagB {
+    background-color: #57d2e8; /* Light gray background */
+    display: inline-block; /* Ensures the background only wraps around each span */
+    padding: 3px 5px; /* Add some space inside the background */
+    margin: 0 5px; /* Add spacing between hashtags */
+    border-radius: 5px; /* Optional rounded corners */
+    font-size: 0.9rem; /* Adjust font size if needed */
+    margin: 0px;
+}
+
+.menu-item h5 .hashtagC {
+    background-color: #075aa2; /* Light gray background */
+    color: #f0f0f0;
+    display: inline-block; /* Ensures the background only wraps around each span */
+    padding: 3px 5px; /* Add some space inside the background */
+    margin: 0 5px; /* Add spacing between hashtags */
+    border-radius: 5px; /* Optional rounded corners */
+    font-size: 0.9rem; /* Adjust font size if needed */
+    margin: 0px;
+}
+
+.menu-item h5 .hashtagD {
+    background-color: #04345d; /* Light gray background */
+    color: #f0f0f0;
+    display: inline-block; /* Ensures the background only wraps around each span */
+    padding: 3px 5px; /* Add some space inside the background */
+    margin: 0 5px; /* Add spacing between hashtags */
+    border-radius: 5px; /* Optional rounded corners */
+    font-size: 0.9rem; /* Adjust font size if needed */
+    margin: 0px;
+}
+
+.menu-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 10px rgba(0, 0, 0, 0.15);
+}
+
+
+.tags-container .tag {
+    font-size: 1.1em;
+    color: black;
+    padding: 5px 10px;
+    border-radius: 11px;
+    display: inline-block;
+    font-weight: 600;
+}
+
+
+.tags-container .tag:nth-child(4n+1) {
+    background-color: #b9e875;
+}
+
+.tags-container .tag:nth-child(4n+2) {
+    background-color: #F2E8DF;
+}
+
+.tags-container .tag:nth-child(4n+3) {
+    background-color: #FFCA7D;
+}
+
+.tags-container .tag:nth-child(4n+4) {
+    background-color: #FFDD6C;
+}
+
+
+.tags-container .tag:nth-child(n+7) {
+    display: none;
+}
+
+.cooking-time {
+    padding-bottom: 16px;
+}
+
+#loading-indicator {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(255, 255, 255, 0.8);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 9999;
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #333;
+}
+
+#loading-indicator p {
+    margin: 0;
+}
+
+#loading-screen {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(255, 255, 255, 0.8);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+#loading-screen img {
+    width: 50px;
+    height: 50px;
+}
+#content {
+    display: none;

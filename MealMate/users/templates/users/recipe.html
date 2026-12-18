@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recipe Details</title>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'users/css/recipe.css' %}">
+</head>
+<body>
+    <div class="recipe-header">
+        <h1>{{ recipe.title }}</h1>
+
+        <button class="close-button" onclick="history.back()">✖</button>
+    </div>
+
+    <div class="recipe-info">
+
+        <div class="left-column">
+            <!-- Estimated Time -->
+            <div class="time-servings">
+                <div class="time">
+                    {% if time.0 > 0 %}
+                        <span>Estimated time to cook:</span>
+                        <span>{{ time.0 }} hr {{ time.1 }} min</span>
+                    {% else %}
+                        <span>Estimated time to cook:</span>
+                        <span>{{ time.1 }} min</span>
+                    {% endif %}
+                </div>
+            </div>
+
+            <div class="divider"></div>
+
+            <!-- Description -->
+            <div class="description">
+                <p><b>🍳A Note from the Recipe Author:</b></p>
+                <p>{{ recipe.description }}</p>
+            </div>
+        </div>
+
+
+        <div class="right-column">
+            <!-- Nutrition Facts -->
+            <div class="Nutrition">
+                <table>
+                    <tr>
+                        <td colspan="2"><strong>Nutrition Facts</strong></td>
+                        <td colspan="2" style="font-size: 14px; vertical-align: middle;">% Daily Value (per serving)</td>
+                    </tr>
+                    <tr>
+                        <td>Calories:</td>
+                        <td>{{ nutrition.calories }} kcal</td>
+                        <td>Sodium:</td>
+                        <td>{{ nutrition.sodium }} %</td>
+                    </tr>
+                    <tr>
+                        <td>Sugar:</td>
+                        <td>{{ nutrition.sugar }} %</td>
+                        <td>Protein:</td>
+                        <td>{{ nutrition.protein }} %</td>
+                    </tr>
+                    <tr>
+                        <td>Total fat:</td>
+                        <td>{{ nutrition.total_fat }} %</td>
+                        <td>Carbohydrates:</td>
+                        <td>{{ nutrition.carbohydrates }} %</td>
+                    </tr>
+                    <tr>
+                        <td>Saturated fat:</td>
+                        <td>{{ nutrition.saturated_fat }} %</td>
+                    </tr>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <div class="recipe-content">
+        <!-- Ingredients Section -->
+        <div class="ingredients">
+            <h2>Ingredients</h2>
+            <!-- <p><strong>For the {{ recipe.title }}:</strong></p> -->
+            <ul>
+                {% for ingredient in recipe.ingredients.all %}
+                    <li>{{ ingredient.name }}</li>
+                {% endfor %}
+            </ul>
+        </div>
+
+        <!-- Instructions Section -->
+        <div class="instructions">
+            <h2>Instructions</h2>
+            <ol>
+                {% for step in recipe.instructions %}
+                    <li>{{ step }}</li>
+                {% endfor %}
+            </ol>
+        </div>
+
+    </div>
+
+    <!-- Rating Button -->
+    <div class="rating-button-container">
+        <button onclick="openRatingPopup({{ recipe.id }})" class="rating-button">Rate this Recipe</button>
+    </div>
+</body>
+
+<script>
+    function openRatingPopup(recipeId) {
+        const popupWidth = 800;
+        const popupHeight = 600;
+
+
+        const screenWidth = window.innerWidth || document.documentElement.clientWidth || screen.width;
+        const screenHeight = window.innerHeight || document.documentElement.clientHeight || screen.height;
+
+
+        const left = (screenWidth - popupWidth) / 2 + window.screenX;
+        const top = (screenHeight - popupHeight) / 2 + window.screenY;
+
+        const popupUrl = "{% url 'recipe_rating' 0 %}".replace('0', recipeId);
+        window.open(
+        popupUrl,
+        'RatingPopup',
+        `width=${popupWidth},height=${popupHeight},left=${left},top=${top},scrollbars=yes`
+         );
+    }
+</script>
+</html>

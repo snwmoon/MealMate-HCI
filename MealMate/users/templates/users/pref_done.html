@@ -1,0 +1,20 @@
+{% extends 'users/pref_base.html' %}
+
+{% block title %}All Set{% endblock %}
+
+{% block content %}
+<div class="question-container">
+    <h1>You’re all set!</h1>
+    <p class="subtitle">Enjoy personalized meal and recipe picks, just for you.</p>
+
+    <form method="post">
+        {% csrf_token %}
+        <div class="final-navigation">
+            <button type="submit" class="explore-button">Explore</button>
+        </div>
+
+    </form>
+</div>
+
+
+{% endblock %}

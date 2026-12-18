@@ -1,0 +1,16 @@
+{% extends 'users/change_options_base.html' %}
+
+{% block title %}Preferences{% endblock %}
+
+{% block extra_styles %}
+{% load static %}
+<link rel="stylesheet" href="{% static 'users/css/change_options.css' %}">
+{% endblock %}
+
+{% block content %}
+
+    <div class="container">
+    <button class="close-button" onclick="history.back()">✖</button>
+        {% include 'users/options.html' %}
+    </div>
+{% endblock %}
